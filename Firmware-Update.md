@@ -1,1 +1,16 @@
-Firmware Update:
+**Firmware Update Notice**  
+
+**After January 24, 2024**  
+All devices manufactured after this date come pre-installed with the latest firmware version V4.3d.  
+
+---
+
+**January 24, 2024**  
+
+**New! V4.3d Firmware - Essential Update!**  
+All 2024 models are compatible and recommended to upgrade.  
+
+**Key Updates:**  
+1. Fixed voltage compensation parameters.
+2. Added support for LDN7317 parameters.  
+3. Additional optimizations and improvements.  
