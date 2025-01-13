@@ -14,3 +14,5 @@ All 2024 models are compatible and recommended to upgrade.
 1. Fixed voltage compensation parameters.
 2. Added support for LDN7317 parameters.  
 3. Additional optimizations and improvements.  
+
+https://github.com/Weesky/KB6011/releases/tag/v4.3.0
