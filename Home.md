@@ -2,6 +2,7 @@ Welcome to the KB6011 wiki!
 ### The Geiger-Müller KB6011 (Version 2024): A Professional Radiation Dosimeter
 
 The Geiger-Müller KB6011 (2024 Version) is a high-performance radiation dosimeter designed for environmental radiation monitoring and personal safety protection. This device is capable of triggering an alarm within one second when radiation levels exceed 10 microsieverts per hour (μSv/h), ensuring users can promptly detect potential radiation hazards.
+![DSC00716(1)](https://github.com/user-attachments/assets/13ecc43c-9ddf-42e3-9253-99d8d39eb1b5)
 
 #### Core Technology and Performance
 
@@ -45,6 +46,7 @@ Here, we will publish user manuals in different languages, product specification
 Quickly replaceable without soldering. Built-in parameters include J321, J305, SBM20 (RD003), LND7317.
 The built-in Geiger tube voltage regulator can set the voltage to 350V~500V, compatible with common Geiger tubes. The machine defaults to the J321 Geiger tube, and we will later release a version with the J305. If you prefer high-sensitivity thin-walled metal tubes like SBM20, you can purchase them separately on the market. Their installation is also very simple, just insert the sensor into the clip inside the machine. Thin-walled metal tubes like SBM20 and RD003 can increase the sensitivity to beta particles by +40%.
 
+![5e81ae88a32e7762](https://github.com/user-attachments/assets/197aeb6c-36f4-4370-90bb-c6aa220d3226)
 
 ### Product Parameters:
 - **Radiation types detected:** γ, X-rays (> 48KeV), solid β
@@ -64,7 +66,8 @@ The built-in Geiger tube voltage regulator can set the voltage to 350V~500V, com
 - Type-C cable — 1 piece
 - User manual — 1 sheet
 
-![kb6011](https://github.com/user-attachments/assets/a2423bec-c0c8-4c9c-848a-94926503bce4)
+![1](https://github.com/user-attachments/assets/78e06bb9-9ea1-4cea-a5b1-d8b952cded89)
+
 
 ### National Standard Radiation Thresholds:
 - **>0.5 μSv/h:** Exceeds average level, note the scenario
