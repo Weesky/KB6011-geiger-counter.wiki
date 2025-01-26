@@ -64,21 +64,52 @@ Supports multiple Geiger-Müller tubes, including J321, J305, SBM20 (RD003), and
 ### Warranty:
 18-month official warranty.
 
-## Additional Features:
-- **Modular Sensors**: Easily swap out sensors without soldering.
-- **Voltage Support**: Adjustable tube voltage from 350V to 500V to meet various conditions.
-- **Advanced Settings**: Customizable settings, including calibration coefficients, sensor probe models, and more.
-
 ## Usage Guide:
-### Self-Test Mode:
-Perform a 10-minute self-test to ensure the device is functioning properly.
-
-### Real-Time Monitoring:
-- **CPS/CPM Display**: Real-time counts per second and minute, with a moving 3-minute average.
-- **Instant Value**: Instant peak radiation retention with bar chart visualization.
 
 ![Operation Guide](https://github.com/user-attachments/assets/38c635fa-e952-4ce4-ae4d-80b3b48f1daa)
 
+The **Geiger Counter KB6011** is equipped with advanced features for radiation detection and analysis. Designed for ease of use and comprehensive functionality, this device includes self-test capabilities, flexible voltage settings, statistical functions, and real-time monitoring options. Below is a detailed list of its features:
+
+---
+
+### Optimized List of Functions:
+
+1. **Self-Test Page**
+   - A 10-minute self-test ensures the device is operating correctly. 
+   - Displays firmware version and PCB (Printed Circuit Board) model.
+   - Accessible by:
+     - Starting the device for the first time.
+     - Pressing the "ClearData" button 30 times continuously and restarting.
+
+2. **Real-Time CPM Function (Counts Per Minute)**
+   - Real-time display of radiation particles per minute for accurate monitoring.
+   - Includes a 3-minute moving average for better trend analysis.
+   - Features a 15-second timer for quick measurements.
+
+3. **Statistical Functions**
+   - **Contact**: Counts the number of radiation exposure events (alarm triggers).
+   - **Exp.Time**: Tracks the total duration of radiation exposure.
+
+4. **Inst.val Instant Retention**
+   - Retains peak radiation moments with a 1-second statistical interval.
+   - Bar chart visualization makes data analysis easier.
+
+5. **Particle Sound On/Off**
+   - Customizable sound settings:
+     - **C.O.L Mode**: Disable alarm sound while retaining particle detection sound.
+     - **A.O.I Mode**: Disable particle detection sound while retaining alarm sound.
+   - Buzzer alarm activates when radiation levels exceed >1 µSv/h.
+
+6. **Hidden Settings Access**
+   - Access advanced configuration options by pressing and holding the ↑ and ↓ buttons simultaneously.
+
+7. **500V Voltage Support**
+   - Supports multiple tube voltage levels: 350V, 400V, 450V, and 500V.
+   - Adjustable voltage to prevent brush discharge or to increase sensitivity by up to 10%.
+   - Default voltage is 450V, configurable to meet specific conditions.
+
+8. **Upcoming Tube Compatibility**
+   - Planned future support for **LND7317 tubes**, along with other additional tube models.
 ---
 
 The Geiger-Müller KB6011 offers an excellent balance of performance, ease of use, and customizability for various applications, from casual users to professionals in the radiation safety field.
