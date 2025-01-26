@@ -1,14 +1,16 @@
 Welcome to the KB6011 geiger counter wiki!
-### The Geiger-Müller KB6011 (Version 2024): A Professional Radiation Dosimeter (geiger counter)
+# The Geiger-Müller KB6011 (Version 2024): A Professional Radiation Dosimeter (geiger counter)
 
 The Geiger-Müller KB6011 (2024 Version) is a high-performance radiation dosimeter designed for environmental radiation monitoring and personal safety protection. This device is capable of triggering an alarm within one second when radiation levels exceed 10 microsieverts per hour (μSv/h), ensuring users can promptly detect potential radiation hazards.
 ![DSC00716(1)](https://github.com/user-attachments/assets/13ecc43c-9ddf-42e3-9253-99d8d39eb1b5)
 
-#### Core Technology and Performance
+## KB6011 Summary
+- High Sensitivity: The KB6011 uses a J321 Geiger tube, and its shell is only 1.6mm thick with many openings, much thinner than most products on the market that use 2mm to 2.4mm plastic shells. This design not only makes the device lighter but also increases the penetration rate of radiation, resulting in a sensitivity 30% to 50% higher than similar-priced competitors. Additionally, the detection efficiency is significantly improved.
+- Strong Compatibility: The KB6011 supports the high-end mica window pancake tube LND7317 from the United States. With appropriate shell modifications, it can be equipped with LND probes similar to those used in models like Inspector V2 and GMC 600plus.
+- Good Flexibility: The PCB of the KB6011 has been redesigned, not only improving the electrical performance but also creating more space, reserving room for future modification with better sensors.
+- Easy to Disassemble: The KB6011 features an innovative tool-free design with a quick-release shell structure, allowing disassembly in less than 10 seconds. The screwless snap-fit system facilitates quick replacement, and the modular component layout makes maintenance and part replacement easier.
+- TurboQ Acceleration: The KB6011 is equipped with the TurboQ3.5 acceleration algorithm, which can quickly alarm within 1 second when the radiation intensity exceeds 10uSv/h. This reaction speed is truly life-saving in emergencies, especially in the face of sudden high radiation environments, where there is no need to worry about missing the alarm.
 
-- **High-Sensitivity Detector**: The KB6011 is equipped with a 10.5 cm J305 Geiger-Müller tube, which offers 30% to 50% higher sensitivity than many competitors. This allows for more accurate detection of low-level radiation.
-- **Wide Measurement Range**: Supporting a range from 0 to 5000 μSv/h, the device also features energy compensation to reduce interference from different energy levels of radiation.
-- **Flexible Upgrades**: The KB6011 supports DIY upgrades, such as replacing the Geiger tube. It is currently compatible with the LND7317 tube, and future compatibility with more tube types is expected.
 
 Here, we will publish user manuals in different languages, product specifications, datasheets, and share some general knowledge.If you like this product, you can place an order on  [ebay](https://www.ebay.com/itm/226538257863)or [AliExpress](https://www.aliexpress.com//item/2251832871987194.html).
 
