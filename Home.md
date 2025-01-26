@@ -29,7 +29,8 @@ Here, we will publish user manuals in different languages, product specification
 - **Ambient Radiation Test:** Place the device 1 meter above the ground, avoiding beta radiation from the ground. Conduct testing in open spaces for 5 minutes and observe the average readings on the display.
 - **Radiation Source Search:** Switch the display to the histogram interface and scan the object near the back of the device. Observe the graphical display and listen for alarm sounds.
 - **DR/X-ray Leakage Test:** Observe the device's instant readings when exposed to radiation.
-![O1CN0198Uyig1uX7SFADeGy_!!87456046](https://github.com/user-attachments/assets/13eacb81-7469-4a6d-a871-e7ad4134d87d)
+
+![402436079-13eacb81-7469-4a6d-a871-e7ad4134d87d](https://github.com/user-attachments/assets/612f10dc-ef45-4e2a-a8db-8b0360c158c3)
 
 
 
@@ -37,6 +38,13 @@ Here, we will publish user manuals in different languages, product specification
 - **Personal Use:** For daily home protection and workplace personal safety. Radiation detection during home renovations, travel protection, ore detection, jade, negative ions in soil, marble, ceramic tiles, and mineral samples.
 - **Hobbyist Use:** Suitable for antique enthusiasts, metal detectors, negative ion powders, decorative materials, and ceramic tile detection.
 - **Professional Use:** Detect radiation leakage from X-ray machines, CT, DR, CBCT, and other equipment. Detect industrial and medical radiation sources. Includes detection for patients who have been injected or treated with certain radiation-emitting medical substances (e.g., PET, bone scans). Suitable for medical professionals for personal protection.
+
+![盖革管en](https://github.com/user-attachments/assets/58d4cd21-e69c-4943-b61b-01e85c979d49)
+
+### Supports multiple Geiger tube parameters (sensors)
+Quickly replaceable without soldering. Built-in parameters include J321, J305, SBM20 (RD003), LND7317.
+The built-in Geiger tube voltage regulator can set the voltage to 350V~500V, compatible with common Geiger tubes. The machine defaults to the J321 Geiger tube, and we will later release a version with the J305. If you prefer high-sensitivity thin-walled metal tubes like SBM20, you can purchase them separately on the market. Their installation is also very simple, just insert the sensor into the clip inside the machine. Thin-walled metal tubes like SBM20 and RD003 can increase the sensitivity to beta particles by +40%.
+
 
 ### Product Parameters:
 - **Radiation types detected:** γ, X-rays (> 48KeV), solid β
@@ -55,9 +63,8 @@ Here, we will publish user manuals in different languages, product specification
 - Device — 1 piece
 - Type-C cable — 1 piece
 - User manual — 1 sheet
-![1](https://github.com/user-attachments/assets/26234838-d918-4eba-8481-c71377fe85a5)
 
-
+![kb6011](https://github.com/user-attachments/assets/a2423bec-c0c8-4c9c-848a-94926503bce4)
 
 ### National Standard Radiation Thresholds:
 - **>0.5 μSv/h:** Exceeds average level, note the scenario
