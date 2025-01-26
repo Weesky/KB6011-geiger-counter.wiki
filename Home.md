@@ -1,10 +1,15 @@
 Welcome to the KB6011 wiki!
+### The Geiger-Müller KB6011 (Version 2024): A Professional Radiation Dosimeter
 
+The Geiger-Müller KB6011 (2024 Version) is a high-performance radiation dosimeter designed for environmental radiation monitoring and personal safety protection. This device is capable of triggering an alarm within one second when radiation levels exceed 10 microsieverts per hour (μSv/h), ensuring users can promptly detect potential radiation hazards.
 
-Here, we will publish user manuals in different languages, product specifications, datasheets, and share some general knowledge. If you like this product, you can purchase it on eBay or AliExpress.
+#### Core Technology and Performance
 
+- **High-Sensitivity Detector**: The KB6011 is equipped with a 10.5 cm J305 Geiger-Müller tube, which offers 30% to 50% higher sensitivity than many competitors. This allows for more accurate detection of low-level radiation.
+- **Wide Measurement Range**: Supporting a range from 0 to 5000 μSv/h, the device also features energy compensation to reduce interference from different energy levels of radiation.
+- **Flexible Upgrades**: The KB6011 supports DIY upgrades, such as replacing the Geiger tube. It is currently compatible with the LND7317 tube, and future compatibility with more tube types is expected.
 
-If need to purchase the KB6011 Geiger counter, you can place an order on eBay or AliExpress.
+Here, we will publish user manuals in different languages, product specifications, datasheets, and share some general knowledge.If you like this product, you can place an order on  [ebay](https://www.ebay.com/itm/226538257863)or [AliExpress](https://www.aliexpress.com//item/2251832871987194.html).
 
 # User Manual for KB6011 Fourth-Generation Nuclear Radiation Detector, 2024 Edition
 ## Personal Dosimeter, Revised in 2024
@@ -17,8 +22,6 @@ If need to purchase the KB6011 Geiger counter, you can place an order on eBay or
 - **Special alloy compensation coating**
 - **Type-C firmware updates**
 - **Adjustable advanced parameters**
-
-![391f9ae88ac3d1f4](https://github.com/user-attachments/assets/ff452383-d606-4e9e-aa6c-333a2fe4adde) 
 
 ### Detection Methods:
 - **General Testing Methods:** Place the device against the testing object, wait for 60 seconds (4 cycles), and ensure the readings stabilize. For marble radiation testing, the recommended testing time is 5 minutes; check the average values afterward.
