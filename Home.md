@@ -1,5 +1,5 @@
-Welcome to the KB6011 wiki!
-### The Geiger-Müller KB6011 (Version 2024): A Professional Radiation Dosimeter
+Welcome to the KB6011 geiger counter wiki!
+### The Geiger-Müller KB6011 (Version 2024): A Professional Radiation Dosimeter (geiger counter)
 
 The Geiger-Müller KB6011 (2024 Version) is a high-performance radiation dosimeter designed for environmental radiation monitoring and personal safety protection. This device is capable of triggering an alarm within one second when radiation levels exceed 10 microsieverts per hour (μSv/h), ensuring users can promptly detect potential radiation hazards.
 ![DSC00716(1)](https://github.com/user-attachments/assets/13ecc43c-9ddf-42e3-9253-99d8d39eb1b5)
