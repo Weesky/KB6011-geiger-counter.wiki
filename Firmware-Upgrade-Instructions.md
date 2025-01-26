@@ -33,3 +33,16 @@ We use GD32 chips, so first download the corresponding burning software.
 - **Do Not Release the Power Button:**  
    During the entire burning process, do not release the power button (especially when the progress bar is scrolling) until the burning is complete.  
    - This is necessary to prevent unexpected power loss, which may lead to errors and damage to the device.
+
+
+
+January 24, 2024
+## New! [v4.3.0](https://github.com/Weesky/KB6011/releases/tag/v4.3.0) Firmware - Essential Update!
+All 2024 models are compatible and recommended to upgrade.
+
+### Key Updates:
+
+Fixed voltage compensation parameters.
+Added support for LDN7317 parameters.
+Additional optimizations and improvements.
+https://github.com/Weesky/KB6011/releases/tag/v4.3.0
